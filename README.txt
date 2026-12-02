@@ -11,9 +11,8 @@ Browser-based · Three.js · Fully offline · 3 playable levels
 Developer
 
   - Game title : Ashen Crown
-  - Developer : [Your name] (solo project)
-  - Course : Capstone: AI-directed game development
-  - Showcase : December 2, 4:30 PM, Esports Lounge, University Gateway Building, Room 315
+  - Developer : Hansini Podila
+
 
 Quick Links
 

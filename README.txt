@@ -175,6 +175,4 @@ Troubleshooting
   - No sound : Click inside the game once (browsers block audio until you interact) and check your volume
   - Game stops responding : Close the server window (Ctrl + C) and relaunch Start Game.bat
 
-============================================================
 
-Ashen Crown · [Your name] · Capstone Showcase, December 2
